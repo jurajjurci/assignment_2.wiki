@@ -2,11 +2,12 @@ Welcome to the Movie Browser App, a simple yet functional Android application de
 
 Key Features:
 
-• Movie List: The default screen on launch shows a scrollable list of popular movies with titles, images, and an favorite icon. The list supports infinite scrolling using Paging.
-• Movie Detail: Selecting a movie takes you to a detailed view with additional information about the movie, such as the original title, release date, and language. Movies can be marked as favorites, and these preferences are saved even after the app is relaunched.
-• Settings Screen: This screen allows users to switch between different themes—Light, Dark, or System default—providing flexibility to match the app’s appearance to the user’s preference.
-• Info Screen: Displays app version, developer information, and device details.
-
+<ul>
+<li>Movie List: The default screen on launch shows a scrollable list of popular movies with titles, images, and an favorite icon. The list supports infinite scrolling using Paging.</li>
+<li>Movie Detail: Selecting a movie takes you to a detailed view with additional information about the movie, such as the original title, release date, and language. Movies can be marked as favorites, and these preferences are saved even after the app is relaunched.</li>
+<li>Settings Screen: This screen allows users to switch between different themes—Light, Dark, or System default—providing flexibility to match the app’s appearance to the user’s preference.</li>
+<li>Info Screen: Displays app version, developer information, and device details.</li>
+</ul>
 Technical Overview:
 
 	•	Kotlin & Jetpack Compose: The app is built using Jetpack Compose, offering a modern UI development framework for a responsive and declarative UI experience.
