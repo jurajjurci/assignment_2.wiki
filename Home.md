@@ -1,4 +1,4 @@
-<p>Welcome to the <strong>Movie Browser App</strong>, a simple yet functional Android application designed to fetch and display a list of popular movies using the TMDb API. This project demonstrates a multi-module architecture in Kotlin with a focus on modern Android development practices, such as Jetpack Compose, Dagger/Hilt for Dependency Injection, Retrofit for network communication, and Paging for handling large datasets. The app has a clean and responsive UI, optimized for both portrait and landscape modes.</p>
+<p>Welcome to the <strong>Movie App</strong>, a simple yet functional Android application designed to fetch and display a list of popular movies using the TMDb API. This project demonstrates a multi-module architecture in Kotlin with a focus on modern Android development practices, such as Jetpack Compose, Dagger/Hilt for Dependency Injection, Retrofit for network communication, and Paging for handling large datasets. The app has a clean and responsive UI, optimized for both portrait and landscape modes.</p>
 
 <h2>Key Features:</h2>
 
