@@ -51,6 +51,17 @@
             </a>
         </th>
     </tr>
+![Screenshot_20240919_165310](https://github.com/user-attachments/assets/ca085848-26cf-4d90-8dcd-99293fb934e0)
+![Screenshot_20240919_165310](https://github.com/user-attachments/assets/ca085848-26cf-4d90-8dcd-99293fb934e0)
+![Screenshot_20240919_165257](https://github.com/user-attachments/assets/9d2cf497-e181-403b-933e-1fffd8e0a172)
+![Screenshot_20240919_165257](https://github.com/user-attachments/assets/9d2cf497-e181-403b-933e-1fffd8e0a172)
+![Screenshot_20240919_165245](https://github.com/user-attachments/assets/b47282ab-a03b-4340-97b4-d82f5889f221)
+![Screenshot_20240919_165245](https://github.com/user-attachments/assets/b47282ab-a03b-4340-97b4-d82f5889f221)
+![Screenshot_20240919_165235](https://github.com/user-attachments/assets/2babed05-fdab-41c5-9e81-8a9d5bbba60d)
+![Screenshot_20240919_165235](https://github.com/user-attachments/assets/2babed05-fdab-41c5-9e81-8a9d5bbba60d)
+![Screenshot_20240919_165157](https://github.com/user-attachments/assets/c4c4b7c5-3596-4f2a-a889-6b69503d4211)
+![Screenshot_20240919_165157](https://github.com/user-attachments/assets/c4c4b7c5-3596-4f2a-a889-6b69503d4211)
+
 </table>
 
 This app is a showcase of my skills in modern Android development, demonstrating efficient use of Compose, Paging, and Dependency Injection while providing a smooth and enjoyable user experience.
