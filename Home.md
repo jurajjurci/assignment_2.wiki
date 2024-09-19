@@ -38,7 +38,6 @@
         <img src="https://github.com/user-attachments/assets/c4c4b7c5-3596-4f2a-a889-6b69503d4211" alt="Screenshot_20240919_165157" width="300"/>
       </a>
     </td>
-
   </tr>
   <tr>
     <td>
