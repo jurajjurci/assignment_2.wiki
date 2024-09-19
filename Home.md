@@ -27,41 +27,38 @@
     <li><strong>Crash-Free:</strong> The app is built to handle edge cases gracefully, ensuring a stable and reliable experience.</li>
 </ul>
 <table>
-    <tr>
-        <th>
-            <a href="https://github.com/user-attachments/assets/6b49c861-58af-4b5f-ba65-1d6993cd397a">
-                <img src="https://github.com/user-attachments/assets/6b49c861-58af-4b5f-ba65-1d6993cd397a" alt="Screenshot_20240918_225715" width="300"/>
-            </a>
-        </th>
-        <th>
-            <a href="https://github.com/user-attachments/assets/9aabafb2-f8ea-43ec-8350-0208d2140aba">
-                <img src="https://github.com/user-attachments/assets/9aabafb2-f8ea-43ec-8350-0208d2140aba" alt="Screenshot_20240918_230048" width="300"/>
-            </a>
-        </th>
-    </tr>
-    <tr>
-        <th>
-            <a href="https://github.com/user-attachments/assets/db55b3bb-71cb-4a32-9cc9-f2ace8611221">
-                <img src="https://github.com/user-attachments/assets/db55b3bb-71cb-4a32-9cc9-f2ace8611221" alt="Screenshot_20240918_230103" width="300"/>
-            </a>
-        </th>
-        <th>
-            <a href="https://github.com/user-attachments/assets/41c28e94-201c-4808-a388-c4e4b51d0a24">
-                <img src="https://github.com/user-attachments/assets/41c28e94-201c-4808-a388-c4e4b51d0a24" alt="Screenshot_20240918_230116" width="300"/>
-            </a>
-        </th>
-    </tr>
-![Screenshot_20240919_165310](https://github.com/user-attachments/assets/ca085848-26cf-4d90-8dcd-99293fb934e0)
-![Screenshot_20240919_165310](https://github.com/user-attachments/assets/ca085848-26cf-4d90-8dcd-99293fb934e0)
-![Screenshot_20240919_165257](https://github.com/user-attachments/assets/9d2cf497-e181-403b-933e-1fffd8e0a172)
-![Screenshot_20240919_165257](https://github.com/user-attachments/assets/9d2cf497-e181-403b-933e-1fffd8e0a172)
-![Screenshot_20240919_165245](https://github.com/user-attachments/assets/b47282ab-a03b-4340-97b4-d82f5889f221)
-![Screenshot_20240919_165245](https://github.com/user-attachments/assets/b47282ab-a03b-4340-97b4-d82f5889f221)
-![Screenshot_20240919_165235](https://github.com/user-attachments/assets/2babed05-fdab-41c5-9e81-8a9d5bbba60d)
-![Screenshot_20240919_165235](https://github.com/user-attachments/assets/2babed05-fdab-41c5-9e81-8a9d5bbba60d)
-![Screenshot_20240919_165157](https://github.com/user-attachments/assets/c4c4b7c5-3596-4f2a-a889-6b69503d4211)
-![Screenshot_20240919_165157](https://github.com/user-attachments/assets/c4c4b7c5-3596-4f2a-a889-6b69503d4211)
+  <tr>
+    <td>
+      <a href="https://github.com/user-attachments/assets/2babed05-fdab-41c5-9e81-8a9d5bbba60d">
+        <img src="https://github.com/user-attachments/assets/2babed05-fdab-41c5-9e81-8a9d5bbba60d" alt="Screenshot_20240919_165235" width="300"/>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/user-attachments/assets/c4c4b7c5-3596-4f2a-a889-6b69503d4211">
+        <img src="https://github.com/user-attachments/assets/c4c4b7c5-3596-4f2a-a889-6b69503d4211" alt="Screenshot_20240919_165157" width="300"/>
+      </a>
+    </td>
 
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/user-attachments/assets/b47282ab-a03b-4340-97b4-d82f5889f221">
+        <img src="https://github.com/user-attachments/assets/b47282ab-a03b-4340-97b4-d82f5889f221" alt="Screenshot_20240919_165245" width="300"/>
+      </a>
+    </td>
+    <td>
+      <a href="https://github.com/user-attachments/assets/ca085848-26cf-4d90-8dcd-99293fb934e0">
+        <img src="https://github.com/user-attachments/assets/ca085848-26cf-4d90-8dcd-99293fb934e0" alt="Screenshot_20240919_165310" width="300"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <a href="https://github.com/user-attachments/assets/9d2cf497-e181-403b-933e-1fffd8e0a172">
+        <img src="https://github.com/user-attachments/assets/9d2cf497-e181-403b-933e-1fffd8e0a172" alt="Screenshot_20240919_165257" width="300"/>
+      </a>
+    </td>
+  </tr>
 </table>
 
 This app is a showcase of my skills in modern Android development, demonstrating efficient use of Compose, Paging, and Dependency Injection while providing a smooth and enjoyable user experience.
